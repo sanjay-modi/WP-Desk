@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GTT Desk — NSE Equity GTT Terminal</title>
+    <meta
+      name="description"
+      content="Indian stock trading terminal specializing in Good Till Triggered (GTT) equity order ranking, capital allocation, and execution."
+    />
+    <meta property="og:title" content="GTT Desk — NSE Equity GTT Terminal" />
+    <meta
+      property="og:description"
+      content="Indian stock trading terminal specializing in Good Till Triggered (GTT) equity order ranking, capital allocation, and execution."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <!-- Top Navigation & Progress Stepper (Hidden on Login) -->
+      <header id="topbar" class="topbar is-hidden" aria-label="Primary Navigation">
+        <div class="topbar-inner">
+          <div class="topbar-brand">
+            <span class="brand-wordmark">GTT Desk</span>
+          </div>
+
+          <nav id="stepper-nav" class="stepper" aria-label="Workflow Progress">
+            <!-- Populated dynamically by app.js -->
+          </nav>
+
+          <div class="topbar-actions">
+            <span id="topbar-user" class="topbar-user">admin</span>
+            <button
+              type="button"
+              id="btn-topbar-reset"
+              class="btn btn-ghost btn-sm"
+              title="Reset session and clear saved state"
+            >
+              Reset Session
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Viewport -->
+      <main id="main-viewport" class="main-viewport">
+        <!-- Views are rendered cleanly into this container by Vanilla JS -->
+      </main>
+
+      <!-- Execution & Confirmation Modal Overlay -->
+      <div id="modal-backdrop" class="modal-backdrop is-hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div id="modal-card" class="modal-card">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <!-- Toast Notification Region -->
+      <div id="toast-region" class="toast-region" aria-live="polite"></div>
+    </div>
+
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

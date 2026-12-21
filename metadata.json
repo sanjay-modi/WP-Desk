@@ -1,0 +1,6 @@
+{
+  "name": "GTT Desk — NSE Equity GTT Terminal",
+  "description": "Indian stock trading terminal specializing in automated Good Till Triggered (GTT) equity order staging, risk-reward ranking, and capital allocation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
