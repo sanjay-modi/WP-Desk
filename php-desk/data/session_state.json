@@ -1,0 +1,13 @@
+{
+    "is_logged_in": false,
+    "username": "",
+    "current_page": 1,
+    "uploaded_file_name": "",
+    "filter_query": "",
+    "min_rr_filter": "all",
+    "capital": 100000,
+    "allocation_mode": "equal",
+    "custom_allocations": {},
+    "workflow_completed": false,
+    "completed_at": ""
+}
